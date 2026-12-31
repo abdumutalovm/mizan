@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-server
+.env
+public/mediapipe
+*.log
+.e2e
+mizan-*.zip
+mizan-bosh-sahifa.png
+.vercel

@@ -1,0 +1,45 @@
+{
+  "name": "mizan-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mizan: 3D previz skeletidan boshlanadigan AI kino studiyasi",
+  "engines": { "node": ">=22.9" },
+  "scripts": {
+    "dev": "concurrently -k -n web,api -c cyan,magenta \"vite\" \"tsx watch --env-file-if-exists=.env server/node.ts\"",
+    "build": "vite build && esbuild server/node.ts --bundle --platform=node --format=esm --packages=external --outfile=dist-server/node.js",
+    "start": "node --env-file-if-exists=.env dist-server/node.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "node scripts/e2e.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.25.0",
+    "@elevenlabs/elevenlabs-js": "2.86.0",
+    "@fal-ai/client": "1.11.0",
+    "@fontsource-variable/archivo": "6.0.2",
+    "@fontsource-variable/martian-mono": "6.0.3",
+    "@hono/node-server": "2.2.0",
+    "@mediapipe/tasks-vision": "1.5.0",
+    "hono": "5.0.7",
+    "mediabunny": "1.66.8",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.188.0",
+    "zod": "4.6.7",
+    "zustand": "5.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.188.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "concurrently": "10.1.0",
+    "esbuild": "0.28.2",
+    "tsx": "4.23.18",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}

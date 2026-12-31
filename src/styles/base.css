@@ -1,0 +1,22 @@
+:root {
+  --g0: #111112; --g1: #161616; --g2: #1e1e1e; --g3: #262626; --g4: #303030; --g5: #3c3c3c; --g6: #565654;
+  --ink: #ececea; --dim: #a9a9a5; --faint: #7e7e7a; --paper: #f2f0ea; --paper-ink: #17171a;
+  --rec: #e5372b; --rec-ink: #ff7a6e; --sel: #5aa9ff; --ok: #6cc070; --warn: #f0b429; --card: #767674;
+  --sans: 'Archivo Variable', 'Archivo', system-ui, sans-serif; --num: 'Martian Mono Variable', ui-monospace, monospace;
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--g1); color: var(--ink); font: 400 13px/1.45 var(--sans); font-synthesis: none; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4, p, ul, ol, figure, dl, dd { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+button, input, select, textarea { font: inherit; color: inherit; letter-spacing: inherit; }
+button { background: none; border: 0; padding: 0; cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+a { color: inherit; }
+img, video, canvas, svg { display: block; max-width: 100%; }
+:focus-visible { outline: 2px solid var(--sel); outline-offset: 2px; }
+::selection { background: #5aa9ff66; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.num { font-family: var(--num); font-size: .86em; font-variation-settings: 'wdth' 88; font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }
